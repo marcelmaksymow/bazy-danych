@@ -1,0 +1,34 @@
+1.
+1
+CREATE TABLE io_maksymow.client SELECT * company_2025.CLIENT;
+CREATE TABLE io_maksymow.order SELECT * company_2025.ORDER;
+CREATE TABLE io_maksymow.employee SELECT * company_2025.EMPLOYEE;
+
+2
+SElECT * FROM io_maksymowm.order;
+
+3
+SElECT * FROM io_maksymowm.order WHERE ORDER_STATUS = 5;
+
+4
+SELECT ORDER-ID,ORDER_STATUS FROM io_maksymow.order WHERE CLIENT_ID = 1 OR 3 OR 5;
+
+2.
+1
+SELECT * FROM io_maksymowm.employee WHERE FIRST_NAME = 'Agnieszka' AND pensja = 3900;
+
+2
+SELECT * FROM io_maksymowm.employee WHERE pensja >= 5000 AND pensja <= 7000;
+
+3
+SELECT * FROM io_maksymowm.client WHERE SHORT_NAME LIKE '%eco%' AND IS_COMPANY = 1;
+
+3.
+1
+SELECT * FROM io_maksymowm.order WHERE MONTH(ORDER_DATE) IN(6,7);
+
+2
+SELECT * FROM io_maksymowm.client WHERE TAX_IDENTIFIER IS NOT NULL ORDER BY SHORT_NAME;
+
+3
+SELECT * FROM employee ORDER BY(DESC) BIRTH_DATE LIMIT 5;
